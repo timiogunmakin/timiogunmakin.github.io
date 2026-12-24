@@ -23,6 +23,7 @@
 }
 
 [data-theme="dark"] {
+  color-scheme: dark;
   --bg:           #0f172a;
   --surface:      #1e293b;
   --ink:          #f1f5f9;
@@ -109,6 +110,10 @@ header nav {
 #menu a:hover { color: var(--accent); text-decoration: none; }
 
 .theme-btn {
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+  font-size: 16px;
   display: flex;
   align-items: center;
   justify-content: center;
