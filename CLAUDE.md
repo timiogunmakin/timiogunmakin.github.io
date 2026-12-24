@@ -33,7 +33,7 @@ Two HTML pages: `index.html` (portfolio/CV) and `photos.html` (photography galle
 
 ### Theme / dark mode
 
-Theme init, sticky-header scroll handler, and the theme toggle button listener are **inlined at the bottom of each HTML file** (not in `scripts.js`). `data-theme` is set on `<html>` at page load from `localStorage`; the default is `auto` (follows `prefers-color-scheme`).
+Loading `js/theme.js` in the head applies the device theme before first paint. The header button stores a manual override in localStorage. Switching back to the device theme clears the override and resumes live updates.
 
 ### Photography page (`photos.html`)
 

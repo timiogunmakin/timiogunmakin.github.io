@@ -6,6 +6,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Photography – Timi Ogunmakin</title>
+    <script src="js/theme.js"></script>
     <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
     <link rel="icon" href="favicon.ico" type="image/x-icon">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -179,9 +180,9 @@
                 <li><a href="photos.html"           class="no-scroll nav-current">Photography</a></li>
                 <li><a href="index.html#contact"   class="no-scroll">Contact</a></li>
                 <li>
-                    <a href="#" class="js-set-theme-auto no-scroll theme-btn" aria-label="Switch to automatic theme">
-                        <i class="fa fa-moon" aria-hidden="true"></i>
-                    </a>
+                    <button type="button" class="theme-btn" aria-label="Toggle color theme">
+                        <i class="fa fa-moon-o" aria-hidden="true"></i>
+                    </button>
                 </li>
             </ul>
         </nav>
@@ -312,28 +313,12 @@
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
     <script src="js/scripts.js"></script>
     <script>
-    // ── Theme (same as index.html) ──
-    function setTheme(mode) {
-        if (mode === 'auto') {
-            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-            document.documentElement.setAttribute('data-theme', prefersDark ? 'dark' : 'light');
-            localStorage.setItem('theme', 'auto');
-        }
-    }
-
     window.addEventListener('DOMContentLoaded', () => {
-        const saved = localStorage.getItem('theme');
-        if (!saved || saved === 'auto') setTheme('auto');
         document.getElementById('current-year').textContent = new Date().getFullYear();
     });
 
     window.addEventListener('scroll', () => {
         document.querySelector('header').classList.toggle('sticky', window.scrollY > 60);
-    });
-
-    document.querySelector('.js-set-theme-auto')?.addEventListener('click', e => {
-        e.preventDefault();
-        setTheme('auto');
     });
 
     // ── Lightbox ──
