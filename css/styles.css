@@ -310,6 +310,27 @@ body.active #mobile-menu-open { display: none; }
 }
 
 /* ==============================================
+   Projects
+   ============================================== */
+.project-groups { text-align: left; }
+
+.project-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.project-groups h3 {
+  font-family: var(--ff-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: .5rem;
+}
+
+.project-groups .fa { font-size: .8em; }
+
+/* ==============================================
    Education
    ============================================== */
 .edu-list { display: flex; flex-direction: column; gap: 2.5rem; }
